@@ -576,7 +576,7 @@
       "state": "Sydney",
       "category": "Scrubber",
       "serial": "1097",
-      "hours": "NA",
+      "hours": "635",
       "powerType": "Not specified",
       "price": "25000",
       "sharepointUrl": "",
@@ -604,7 +604,7 @@
       "state": "Sydney",
       "category": "Scrubber",
       "serial": "1149",
-      "hours": "635",
+      "hours": "137",
       "powerType": "Not specified",
       "price": "25000",
       "sharepointUrl": "",
@@ -623,6 +623,23 @@
       ],
       "dateAdded": "2026-07-28T00:00:00.000Z",
       "notes": "3M Safety Light"
+    },
+
+    {
+      "id": "E100",
+      "name": "E100",
+      "state": "Sydney",
+      "category": "Scrubber",
+      "serial": "0290",
+      "hours": "254",
+      "powerType": "Not specified",
+      "price": "25000",
+      "sharepointUrl": "",
+      "images": [
+
+      ],
+      "dateAdded": "2026-07-28T00:00:00.000Z",
+      "notes": ""
     },
     {
       "id": "TR",
@@ -774,32 +791,6 @@
       ],
       "dateAdded": "2026-07-28T00:00:00.000Z",
       "notes": ""
-    },
-
-    {
-      "id": "M1",
-      "name": "M1",
-      "state": "Sydney",
-      "category": "Sweeper",
-      "serial": "6695",
-      "hours": "NA",
-      "powerType": "Not specified",
-      "price": "5000",
-      "sharepointUrl": "",
-      "images": [
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05112.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05113.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05114.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05115.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05116.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05117.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05118.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05119.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05120.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05121.webp"
-      ],
-      "dateAdded": "2026-07-28T00:00:00.000Z",
-      "notes": "2019 Model"
     },
     {
       "id": "M2",
@@ -1335,37 +1326,8 @@
       "dateAdded": "2026-07-28T00:00:00.000Z",
       "notes": "Additional cost if battery required"
     },
-    {
-      "id": "m_seed10",
-      "name": "P7 Diesel",
-      "state": "Sydney",
-      "category": "Sweeper",
-      "serial": "0023",
-      "hours": "82.8",
-      "powerType": "Diesel",
-      "price": "52,000",
-      "sharepointUrl": "",
-      "images": [
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04863.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04864.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04865.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04866.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04867.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04868.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04869.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04870.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04871.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04872.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04873.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04874.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04875.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04876.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04877.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04878.webp"
-      ],
-      "dateAdded": "2026-07-28T00:00:00.000Z",
-      "notes": ""
-    },
+
+    
     {
       "id": "m_seed12",
       "name": "M6 LPG",
@@ -1761,7 +1723,7 @@
       "state": "Sydney",
       "category": "Scrubber",
       "serial": "1158",
-      "hours": "NA",
+      "hours": "0",
       "powerType": "Not specified",
       "price": "25000",
       "sharepointUrl": "",
@@ -1781,7 +1743,7 @@
         "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05231.webp"
       ],
       "dateAdded": "2026-07-28T00:00:00.000Z",
-      "notes": "Overhead guard"
+      "notes": "Overhead guard, hour meter reset. Side broom Attachment"
     }
   ]
 }
