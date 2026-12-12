@@ -1147,32 +1147,6 @@
       "notes": "2011 Model"
     },
     {
-      "id": "m_seed04",
-      "name": "M1 EB",
-      "state": "Sydney",
-      "category": "Sweeper",
-      "serial": "6545",
-      "hours": "",
-      "powerType": "Not specified",
-      "price": "5000",
-      "sharepointUrl": "",
-      "images": [
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04993.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04994.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04995.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04996.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04997.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04998.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC04999.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05000.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05001.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05002.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05003.webp"
-      ],
-      "dateAdded": "2026-07-28T00:00:00.000Z",
-      "notes": "2018 Model"
-    },
-    {
       "id": "m_seed05",
       "name": "M3 1201 EB",
       "state": "Sydney",
@@ -1563,27 +1537,6 @@
         "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05569.webp"
       ],
       "notes": "2007 Model",
-      "dateAdded": "2026-07-29T01:09:57.114223Z"
-    },
-    {
-      "id": "m_65d4394e7a",
-      "name": "RLA400",
-      "state": "Sydney",
-      "category": "Scrubber",
-      "serial": "NA",
-      "hours": "NA",
-      "powerType": "Not specified",
-      "price": "3000",
-      "sharepointUrl": "",
-      "images": [
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05542.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05543.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05544.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05545.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05546.webp",
-        "https://pub-8463b5905d6c43b196067d28a2e6a33f.r2.dev/DSC05547.webp"
-      ],
-      "notes": "Brand new.",
       "dateAdded": "2026-07-29T01:09:57.114223Z"
     },
     {
